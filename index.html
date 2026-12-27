@@ -21,6 +21,14 @@
 <body data-scene="opening">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
+      <path id="twig" d="M0 0V-13M-3.75-9 0-5.5 3.75-9M-2.4-12 0-9.7 2.4-12"/>
+      <symbol id="flake" viewBox="-16 -16 32 32">
+        <g fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+          <use href="#twig"/><use href="#twig" transform="rotate(60)"/><use href="#twig" transform="rotate(120)"/>
+          <use href="#twig" transform="rotate(180)"/><use href="#twig" transform="rotate(240)"/><use href="#twig" transform="rotate(300)"/>
+          <path d="M0-5.5 4.76-2.75V2.75L0 5.5-4.76 2.75V-2.75Z"/>
+        </g>
+      </symbol>
       <symbol id="north-star" viewBox="-32 -32 64 64">
         <path fill="currentColor" d="M0-32C1.6-6 3-2 24 0C3 2 1.6 6 0 32C-1.6 6-3 2-24 0C-3-2-1.6-6 0-32Z"/>
         <path fill="currentColor" d="M-14-14L0-3L14-14L3 0L14 14L0 3L-14 14L-3 0Z"/>
@@ -34,11 +42,11 @@
   <div id="fallback-year"></div>
   <main>
     <section id="opening" aria-labelledby="title">
-      <div class="year"><i></i><svg><use href="#north-star"/></svg>2027<svg><use href="#north-star"/></svg><i></i></div>
-      <h1 id="title"><span>Шинэ жилийн</span> <strong>ид шид</strong> <small>эхлэх гэж байна...</small></h1>
-      <button id="enter" type="button" disabled>Эхлүүлэх <span>✦</span></button>
+      <div class="year"><i></i><svg aria-hidden="true"><use href="#flake"/></svg>2027<svg aria-hidden="true"><use href="#flake"/></svg><i></i></div>
+      <h1 id="title"><span>Шинэ жилийн</span> <strong>ид шид</strong><svg class="twinkle one" aria-hidden="true"><use href="#north-star"/></svg><svg class="twinkle two" aria-hidden="true"><use href="#north-star"/></svg> <small>эхлэх гэж байна...</small></h1>
+      <button id="enter" type="button" disabled><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5a1.5 1.5 0 0 1 2.3-1.27L20 10.8a1.4 1.4 0 0 1 0 2.4L8.3 20.27A1.5 1.5 0 0 1 6 19Z"/></svg>Эхлүүлэх <span>✦</span></button>
     </section>
-    <div id="subtitle" hidden>Хо хо хо! Та бүхэндээ шинэ оны мэнд хүргэе!</div>
+    <div id="subtitle" lang="mn" hidden>Хо хо хо! Та бүхэндээ шинэ оны мэнд хүргэе!</div>
     <div id="newyear" hidden>HAPPY NEW YEAR<span class="sr"> 2027</span></div>
     <section id="greeting" hidden lang="mn" tabindex="-1" aria-labelledby="wish">
       <h2 id="wish">Шинэ оны мэнд хүргэе!</h2>
@@ -80,7 +88,7 @@
       <path class="off" d="M18 11l6 6m0-6-6 6"/>
     </svg>
   </button>
-  <div id="loading" role="status"><svg><use href="#north-star"/></svg><b>2027</b><i></i><span>Ачаалж байна...</span></div>
+  <div id="loading" role="status"><svg><use href="#flake"/></svg><b>2027</b><i></i><span>Ачаалж байна...</span></div>
   <audio id="music" data-voice="" src="./assets/music.mp3" preload="auto" playsinline></audio>
   <noscript>Шинэ оны мэнд хүргэе! Please enable JavaScript for the film.</noscript>
 </body>
