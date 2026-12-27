@@ -1,0 +1,14 @@
+Midnight 2027 — Mongolian greeting
+Хо хо хо! Та бүхэндээ шинэ оны мэнд хүргэе!
+
+Synthetic speech for this personal, noncommercial greeting was made locally
+with the Mongolian MMS-TTS model by Meta AI, Vineel Pratap et al. (2023).
+Model https://huggingface.co/facebook/mms-tts-mon
+Revision 4079cfbea1b6c96b53316bfd20aa93f8a50dfc9d
+Model license CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/
+
+The original model weights were used without modification. The input mapped
+the modern Mongolian letter ш to the model's token 26. The laughter and
+spoken greeting were edited for pitch, tempo, spacing and ambience.
+The finished greeting in santa.mp3 is also in film-mn.mp3 and story.mp4.
+No voice profile was created or recorded from a visitor.

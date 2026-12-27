@@ -14,6 +14,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Шинэ жилийн ид шид ✦ Happy New Year 2027</title>
   <link rel="icon" href="./assets/star.svg">
+  <link rel="author" href="./assets/SPEECH-CREDITS.txt" title="Монгол мэндчилгээний эх сурвалж">
   <link rel="preload" href="./assets/fonts/lobster-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css">
   <script defer src="./script.js"></script>
@@ -89,7 +90,10 @@
     </svg>
   </button>
   <div id="loading" role="status"><svg><use href="#flake"/></svg><b>2027</b><i></i><span>Ачаалж байна...</span></div>
-  <audio id="music" data-voice="" src="./assets/music.mp3" preload="auto" playsinline></audio>
+  <audio id="music" preload="auto" playsinline>
+    <source id="mongolian-mix" src="./assets/film-mn.mp3" type="audio/mpeg">
+    <source src="./assets/music.mp3" type="audio/mpeg">
+  </audio>
   <noscript>Шинэ оны мэнд хүргэе! Please enable JavaScript for the film.</noscript>
 </body>
 </html>
