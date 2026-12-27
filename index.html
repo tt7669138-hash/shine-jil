@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#020302">
+  <meta name="description" content="A winter night, one last countdown, and a wish for 2027. Шинэ оны мэнд хүргэе!">
+  <meta property="og:title" content="Happy New Year 2027 ✦">
+  <meta property="og:description" content="Шинэ оны мэнд хүргэе! A little midnight magic.">
+  <meta property="og:type" content="website">
+  <title>Midnight ✦ Happy New Year 2027</title>
+  <link rel="icon" href="./assets/star.svg">
+  <link rel="preload" href="./assets/textures/valley.webp" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./script.js"></script>
+</head>
+<body data-scene="opening">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="north-star" viewBox="-32 -32 64 64">
+        <path fill="currentColor" d="M0-32C1.6-6 3-2 24 0C3 2 1.6 6 0 32C-1.6 6-3 2-24 0C-3-2-1.6-6 0-32Z"/>
+        <path fill="currentColor" d="M-14-14L0-3L14-14L3 0L14 14L0 3L-14 14L-3 0Z"/>
+        <circle r="11.5" fill="none" stroke="currentColor" stroke-width=".65"/>
+      </symbol>
+    </defs>
+  </svg>
+  <div id="landscape" aria-hidden="true"></div>
+  <div id="fog" aria-hidden="true"></div>
+  <div id="still" aria-hidden="true"></div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div id="fallback-year" aria-hidden="true">2026</div>
+  <div id="wash" aria-hidden="true"></div>
+  <main>
+    <section id="opening" aria-labelledby="title">
+      <div class="flourish"><i></i><svg aria-hidden="true"><use href="#north-star"/></svg><i></i></div>
+      <h1 id="title">THE FINAL MOMENTS OF <span class="sr">2026</span></h1>
+      <div class="entry">
+        <button id="enter" class="gold" type="button" disabled>Tap to Experience <span>✦</span></button>
+        <div class="loader" role="status" aria-label="Loading"><i></i><i></i><i></i></div>
+      </div>
+    </section>
+    <div id="newyear" hidden>HAPPY NEW YEAR<span class="sr"> 2027</span></div>
+    <section id="greeting" hidden lang="mn" tabindex="-1" aria-labelledby="wish">
+      <div class="flourish"><i></i><svg aria-hidden="true"><use href="#north-star"/></svg><i></i></div>
+      <h2 id="wish">Шинэ оны мэнд хүргэе!</h2>
+      <p>Ирж буй 2027 он тань аз жаргал, амжилт бүтээл, инээд хөөр, мартагдашгүй сайхан дурсамжаар дүүрэн байх болтугай.</p>
+      <p>Хүсэл мөрөөдөл бүхэн тань биелэх болтугай.</p>
+      <div class="actions" lang="en">
+        <button id="replay" type="button" class="outline">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a9 9 0 1 1 2.5 8M3 4v6h6"/></svg>Replay Experience
+        </button>
+        <button id="share" type="button" class="gold" aria-haspopup="dialog" aria-controls="sharing">Share <span>✦</span></button>
+      </div>
+    </section>
+  </main>
+  <dialog id="sharing" lang="mn" aria-labelledby="share-title">
+    <button id="close-share" type="button" aria-label="Хаах">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="story-row">
+      <div class="poster" aria-hidden="true"></div>
+      <div>
+        <h2 id="share-title" lang="en">Instagram Story</h2>
+        <small>18 секунд · 9:16</small>
+        <button id="share-video" type="button" class="gold" hidden>Видео хуваалцах</button>
+        <a id="download-video" download="Midnight-2027.mp4" target="_blank" rel="noopener" href="./assets/story.mp4">Видео татах</a>
+      </div>
+    </div>
+    <p id="story-help"></p>
+    <div class="link-row">
+      <button type="button" class="outline" id="copy-link">Линк хуулах</button>
+      <button type="button" class="outline" id="share-link">Линк хуваалцах</button>
+    </div>
+    <p id="feedback" role="status"></p>
+    <input id="link" hidden readonly aria-label="Сайтын линк">
+  </dialog>
+  <button type="button" id="sound" aria-label="Mute music" title="Mute music" aria-pressed="false">
+    <svg viewBox="0 0 28 28" aria-hidden="true">
+      <path d="M4 11h4l6-5v16l-6-5H4Z"/>
+      <path class="on" d="M18 10a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>
+      <path class="off" d="M18 11l6 6m0-6-6 6"/>
+    </svg>
+  </button>
+  <audio id="music" src="./assets/music.mp3" preload="auto" playsinline></audio>
+  <noscript>Шинэ оны мэнд хүргэе! Please enable JavaScript for the film.</noscript>
+</body>
+</html>
